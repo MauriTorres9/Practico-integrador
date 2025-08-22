@@ -1,0 +1,18 @@
+[
+  {
+    "id": 2,
+    "nombre": "juan perez",
+    "email": "mauritorres808@gmail.com",
+    "edad": 25,
+    "createdAt": "2025-08-22T18:47:39.007Z",
+    "updatedAt": "2025-08-22T18:47:39.007Z"
+  },
+  {
+    "id": 3,
+    "nombre": "pedro",
+    "email": "mauritorres808@gmail.com",
+    "edad": 22,
+    "createdAt": "2025-08-22T18:49:04.518Z",
+    "updatedAt": "2025-08-22T18:49:04.518Z"
+  }
+]

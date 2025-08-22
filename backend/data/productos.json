@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nombre": "Notebook",
+    "precio": 1500,
+    "createdAt": "2025-08-21T20:04:41.877Z",
+    "updatedAt": "2025-08-22T18:47:25.801Z"
+  },
+  {
+    "id": 2,
+    "nombre": "computadora",
+    "precio": 580000,
+    "createdAt": "2025-08-22T18:47:23.388Z",
+    "updatedAt": "2025-08-22T18:47:23.388Z"
+  }
+]
